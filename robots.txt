@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://junhao-319.github.io/intellect-4-cost-calculator/sitemap.xml
